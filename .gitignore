@@ -1,0 +1,8 @@
+/build/
+/build-pgo/
+/campaign_cpu_465/
+/campaign_gpu_465/
+*.log
+*.profraw
+*.profdata
+

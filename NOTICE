@@ -1,0 +1,23 @@
+Eternity II hybrid solver — attribution and modification notice
+================================================================
+
+This distribution contains a modified C++ port of EternityII_Solver by Joshua
+Blackwood:
+
+    https://github.com/jblackwood345/EternityII_Solver
+
+The upstream repository is licensed under version 3 of the GNU General Public
+License. The license and upstream state were verified at master commit:
+
+    f544e42db6f528e05b4e8cb31450fceaca1d5c91
+
+The port and this solver campaign were substantially modified through
+2026-07-19. The modifications include five-clue enforcement, configurable break
+schedules, restart orchestration, independent result verification, exact and
+adaptive CPU tails, and a CUDA-oriented high-throughput search implementation.
+
+The source code and scripts in this handoff are distributed under GNU GPL
+version 3 only. See LICENSE. Puzzle inputs, clue files, and saved board outputs
+are included as reproducibility fixtures; this notice does not claim or grant
+rights in third-party puzzle intellectual property beyond rights held by the
+contributors or otherwise permitted by law.
