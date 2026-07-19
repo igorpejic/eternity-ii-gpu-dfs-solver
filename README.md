@@ -2,14 +2,9 @@ Note: this project was generated with heavy LLM usage to explore their limits.
 
 # Eternity II hybrid searcher with GPU
 
-## What found the included 464
+The goal of the solver is set up to find a partial 465/480 score with 5 forced hints, which would be a record for eternity ii with 5 forced hints.
 
-The board in `result/board_464_1784481819_t57.txt` was found on 2026-07-19 by
-the PGO-built **CPU Blackwood lane** (`src/cpu_solver.cpp`), running alongside
-the CUDA campaign on the RTX 5090 host. The CUDA solver did not claim this
-particular board. It is included because it was an important complementary
-lane: GPU DFS generates deep prefixes at high throughput and host exact/adaptive
-tails try to close the promising prefixes.
+During the search of 1 day running on 2 hosts: one with a RTX 4090 and one with a RTX 5090, the solver found 6 other 464s ([link](https://groups.io/g/eternity2/message/11931)) matching the high score, but no 465 as of yet.
 
 ## Build and verify
 
